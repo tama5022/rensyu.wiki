@@ -13,14 +13,6 @@
 インデックスファイルを作成します。
 お好みのテキストエディタをつかみ、あなたのプロジェクトにindex.htmlファイルを追加します。
 
-index.htmlを
-<！DOCTYPE HTML>
-<HTML>
-<身体>
-<H1>のHello World </ H1>
-<P>私はGitHubのページでホストされています。</ p>
-</ BODY>
-</ HTML>
 
 #4
 コミットと同期
